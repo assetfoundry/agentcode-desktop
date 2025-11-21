@@ -55,6 +55,7 @@ import './browser/parts/statusbar/statusbarPart.js';
 import '../platform/actions/common/actions.contribution.js';
 import '../platform/undoRedo/common/undoRedoService.js';
 import '../platform/mcp/common/mcpResourceScannerService.js';
+import '../platform/cloudAgent/common/cloudAgent.contribution.js';
 import './services/workspaces/common/editSessionIdentityService.js';
 import './services/workspaces/common/canonicalUriService.js';
 import './services/extensions/browser/extensionUrlHandler.js';
@@ -427,5 +428,8 @@ import './contrib/editTelemetry/browser/editTelemetry.contribution.js';
 
 // Opener
 import './contrib/opener/browser/opener.contribution.js';
+
+// Cloud Agent
+import './contrib/cloudAgent/browser/cloudAgent.contribution.js';
 
 //#endregion
